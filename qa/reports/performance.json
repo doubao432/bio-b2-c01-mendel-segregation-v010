@@ -1,0 +1,44 @@
+{
+  "project_id": "bio-b2-c01-mendel-segregation",
+  "version": "0.1.0",
+  "measured_at": "2026-07-13T05:09:33+08:00",
+  "environment": {
+    "target": "http://127.0.0.1:5202/",
+    "server": "vite preview --host 127.0.0.1 --port 5202 --strictPort",
+    "browser": "Codex in-app Browser",
+    "viewport": {
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "thresholds_ms": {
+    "core_visible": 1500,
+    "first_interactive": 2000
+  },
+  "measurements_ms": {
+    "core_visible": 17.9,
+    "first_interactive": 46.2
+  },
+  "document": {
+    "ready_state": "complete",
+    "body_text_length": 1015,
+    "page_width": 1280,
+    "page_height": 720,
+    "horizontal_overflow": false
+  },
+  "runtime_structure": {
+    "dom_elements": 366,
+    "svg_elements": 14,
+    "canvas_elements": 0,
+    "webgl_contexts": 0
+  },
+  "bundle": {
+    "dist_total_bytes": 269797,
+    "javascript_bytes": 229303,
+    "css_bytes": 25810,
+    "javascript_gzip_bytes_reported_by_vite": 72390,
+    "css_gzip_bytes_reported_by_vite": 5830
+  },
+  "console_logs": [],
+  "valid": true
+}

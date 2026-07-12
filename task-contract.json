@@ -1,0 +1,37 @@
+{
+  "project_id": "bio-b2-c01-mendel-segregation",
+  "run_id": "biology-model-factory-20260713-v31",
+  "batch_id": "B001",
+  "queue_order": 2,
+  "book": "必修2《遗传与进化》",
+  "book_order": "02",
+  "chapter": "第1章",
+  "topic": "一对相对性状杂交、分离定律",
+  "priority": "P0",
+  "dimension": "2D",
+  "product_type": "交互模拟器",
+  "route_type": "过程优先型",
+  "resource_class": "L1",
+  "lane": "lightwork",
+  "dev_port": 5202,
+  "initial_version": "0.1.0",
+  "github_repo": "bio-b2-c01-mendel-segregation-v010",
+  "workspace_root": "E:\\keyan project\\基于AI构建3d模型赋能教学\\model-projects\\bio-b2-c01-mendel-segregation",
+  "prompt_path": "E:\\keyan project\\基于AI构建3d模型赋能教学\\docs\\model-prompt-library-v3.1-20260713\\02_必修2_遗传与进化\\P0_第1章_一对相对性状杂交分离定律_2D_交互模拟器.md",
+  "contract_path": "E:\\keyan project\\基于AI构建3d模型赋能教学\\model-factory\\contracts\\bio-b2-c01-mendel-segregation.json",
+  "allowed_write_paths": [
+    "E:\\keyan project\\基于AI构建3d模型赋能教学\\model-projects\\bio-b2-c01-mendel-segregation",
+    "E:\\keyan project\\基于AI构建3d模型赋能教学\\release-staging\\bio-b2-c01-mendel-segregation",
+    "E:\\keyan project\\基于AI构建3d模型赋能教学\\releases\\bio-b2-c01-mendel-segregation"
+  ],
+  "readonly_paths": [
+    "E:\\keyan project\\基于AI构建3d模型赋能教学\\AGENTS.md",
+    "E:\\keyan project\\基于AI构建3d模型赋能教学\\docs\\model-knowledge-points",
+    "E:\\keyan project\\基于AI构建3d模型赋能教学\\docs\\model-prompt-library-v3-20260713",
+    "E:\\keyan project\\基于AI构建3d模型赋能教学\\docs\\model-prompt-library-v3.1-20260713",
+    "E:\\keyan project\\基于AI构建3d模型赋能教学\\docs\\ai-collaboration",
+    "E:\\keyan project\\基于AI构建3d模型赋能教学\\outputs"
+  ],
+  "release_policy": "supervisor_serial_after_qa",
+  "status": "queued"
+}

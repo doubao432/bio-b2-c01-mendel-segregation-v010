@@ -1,0 +1,69 @@
+{
+  "project_id": "bio-b2-c01-mendel-segregation",
+  "version": "0.1.0",
+  "audited_at": "2026-07-12T21:08:19.826Z",
+  "site_dir": "E:\\keyan project\\基于AI构建3d模型赋能教学\\model-projects\\bio-b2-c01-mendel-segregation\\dist",
+  "valid": true,
+  "file_count": 9,
+  "total_bytes": 269797,
+  "structure_count": 13,
+  "cache_name": "bio-b2-c01-mendel-segregation-v0.1.0-20260713a",
+  "required_files": [
+    "index.html",
+    "app.webmanifest",
+    "favicon.svg",
+    "sw.js",
+    "version.json",
+    "structure-manifest.json",
+    ".nojekyll"
+  ],
+  "errors": [],
+  "warnings": [],
+  "files": [
+    {
+      "path": ".nojekyll",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "app.webmanifest",
+      "bytes": 194,
+      "sha256": "6732d861d4968d3f97750089de615bb125132e9788f93372401599df30b11912"
+    },
+    {
+      "path": "assets/index-C9ryjRX5.css",
+      "bytes": 25810,
+      "sha256": "7ce1261d0c6cd353b7a3f8a764e8d98f3a73d5b8be702cc569552bc31e423c1a"
+    },
+    {
+      "path": "assets/index-DfyyKQoq.js",
+      "bytes": 229303,
+      "sha256": "7cc1322b6d7aa2d462d585e4326c4496b6d959df2ec22b096c85af024886ad98"
+    },
+    {
+      "path": "favicon.svg",
+      "bytes": 230,
+      "sha256": "5cacf87ad3e8d3466fa7460d77d5732013e0576ae8b2296c7b08b1f1559c979c"
+    },
+    {
+      "path": "index.html",
+      "bytes": 829,
+      "sha256": "6d6e3acac3a2160bfa8a77af5adb7e2b5e83372557ac1e5b6ee55bb67643a41d"
+    },
+    {
+      "path": "structure-manifest.json",
+      "bytes": 12187,
+      "sha256": "53cdf9db0d61dd50887b6e8664123dafff75ffaa68218fa68ae05ef7a64bc506"
+    },
+    {
+      "path": "sw.js",
+      "bytes": 993,
+      "sha256": "a4327403a3adb2c4515ab9fd1b310b649fec389c41416e6b5b5022d18b7995f4"
+    },
+    {
+      "path": "version.json",
+      "bytes": 250,
+      "sha256": "6391e5aab574e3d51eff5baf0325d989a4c76ea78f138f873fb5c71fc7adf4f8"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "project_id": "bio-b2-c01-mendel-segregation",
+  "state": "release_ready",
+  "phase": "release-queue",
+  "message": "browserqa已释放；0.1.0 staging复审通过，等待串行release通道",
+  "progress": 90,
+  "batch_id": "B001",
+  "queue_order": 2,
+  "resource_class": "L1",
+  "lane": "lightwork",
+  "thread_id": "019f5808-7d41-7bd0-8f07-1f3d0a77c6be",
+  "created_at": "2026-07-12T20:29:00.759794+00:00",
+  "updated_at": "2026-07-12T21:12:33.803494+00:00",
+  "history": [
+    {
+      "at": "2026-07-12T20:29:00.759812+00:00",
+      "state": "initializing",
+      "phase": "bootstrap",
+      "message": "工作区和科学规格模板已初始化"
+    },
+    {
+      "at": "2026-07-12T20:38:16.838379+00:00",
+      "state": "running",
+      "phase": "science-spec",
+      "message": "正在冻结分离定律科学 claim 与交互状态机",
+      "progress": 10
+    },
+    {
+      "at": "2026-07-12T20:43:21.370483+00:00",
+      "state": "running",
+      "phase": "implementation",
+      "message": "科学规格与结构清单已通过门禁，开始实现 2D React 模拟器",
+      "progress": 25
+    },
+    {
+      "at": "2026-07-12T20:53:14.389340+00:00",
+      "state": "qa_running",
+      "phase": "browser-qa",
+      "message": "已获得 browserqa 通道，开始端口 5202 多视口验收",
+      "progress": 60
+    },
+    {
+      "at": "2026-07-12T21:12:33.679328+00:00",
+      "state": "completed_local",
+      "phase": "local-qa-complete",
+      "message": "科学测试11/11、四视口浏览器QA、截图、机器报告、handoff与changelog均达标；browserqa已释放",
+      "progress": 85
+    },
+    {
+      "at": "2026-07-12T21:12:33.803497+00:00",
+      "state": "release_ready",
+      "phase": "release-queue",
+      "message": "browserqa已释放；0.1.0 staging复审通过，等待串行release通道",
+      "progress": 90
+    }
+  ],
+  "qa": {
+    "report": "E:\\keyan project\\基于AI构建3d模型赋能教学\\model-projects\\bio-b2-c01-mendel-segregation\\qa\\reports\\release-audit.json",
+    "registered_at": "2026-07-12T21:12:33.803482+00:00"
+  },
+  "release": {}
+}

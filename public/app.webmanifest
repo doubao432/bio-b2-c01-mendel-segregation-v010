@@ -1,0 +1,9 @@
+{
+  "name": "分离定律实验室",
+  "short_name": "分离定律",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": []
+}

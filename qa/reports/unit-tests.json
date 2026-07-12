@@ -1,0 +1,265 @@
+{
+  "project_id": "bio-b2-c01-mendel-segregation",
+  "version": "0.1.0",
+  "generated_at": "2026-07-12T21:08:17.432Z",
+  "suite": "science-and-state-machine",
+  "total": 11,
+  "passed": 11,
+  "failed": 0,
+  "valid": true,
+  "results": [
+    {
+      "id": "SCI-001",
+      "name": "AA/Aa/aa 配子分布合法且概率守恒",
+      "status": "passed",
+      "evidence": {
+        "genotypes": [
+          "AA",
+          "Aa",
+          "aa"
+        ]
+      }
+    },
+    {
+      "id": "SCI-002",
+      "name": "九种亲本组合理论概率守恒",
+      "status": "passed",
+      "evidence": {
+        "crosses": [
+          {
+            "cross": "AA×AA",
+            "gameteTypes": [
+              1,
+              1
+            ],
+            "genotype": {
+              "AA": 1,
+              "Aa": 0,
+              "aa": 0
+            },
+            "phenotype": {
+              "dominant": 1,
+              "recessive": 0
+            },
+            "genotypeSum": 1,
+            "phenotypeSum": 1
+          },
+          {
+            "cross": "AA×Aa",
+            "gameteTypes": [
+              1,
+              2
+            ],
+            "genotype": {
+              "AA": 0.5,
+              "Aa": 0.5,
+              "aa": 0
+            },
+            "phenotype": {
+              "dominant": 1,
+              "recessive": 0
+            },
+            "genotypeSum": 1,
+            "phenotypeSum": 1
+          },
+          {
+            "cross": "AA×aa",
+            "gameteTypes": [
+              1,
+              1
+            ],
+            "genotype": {
+              "AA": 0,
+              "Aa": 1,
+              "aa": 0
+            },
+            "phenotype": {
+              "dominant": 1,
+              "recessive": 0
+            },
+            "genotypeSum": 1,
+            "phenotypeSum": 1
+          },
+          {
+            "cross": "Aa×AA",
+            "gameteTypes": [
+              2,
+              1
+            ],
+            "genotype": {
+              "AA": 0.5,
+              "Aa": 0.5,
+              "aa": 0
+            },
+            "phenotype": {
+              "dominant": 1,
+              "recessive": 0
+            },
+            "genotypeSum": 1,
+            "phenotypeSum": 1
+          },
+          {
+            "cross": "Aa×Aa",
+            "gameteTypes": [
+              2,
+              2
+            ],
+            "genotype": {
+              "AA": 0.25,
+              "Aa": 0.5,
+              "aa": 0.25
+            },
+            "phenotype": {
+              "dominant": 0.75,
+              "recessive": 0.25
+            },
+            "genotypeSum": 1,
+            "phenotypeSum": 1
+          },
+          {
+            "cross": "Aa×aa",
+            "gameteTypes": [
+              2,
+              1
+            ],
+            "genotype": {
+              "AA": 0,
+              "Aa": 0.5,
+              "aa": 0.5
+            },
+            "phenotype": {
+              "dominant": 0.5,
+              "recessive": 0.5
+            },
+            "genotypeSum": 1,
+            "phenotypeSum": 1
+          },
+          {
+            "cross": "aa×AA",
+            "gameteTypes": [
+              1,
+              1
+            ],
+            "genotype": {
+              "AA": 0,
+              "Aa": 1,
+              "aa": 0
+            },
+            "phenotype": {
+              "dominant": 1,
+              "recessive": 0
+            },
+            "genotypeSum": 1,
+            "phenotypeSum": 1
+          },
+          {
+            "cross": "aa×Aa",
+            "gameteTypes": [
+              1,
+              2
+            ],
+            "genotype": {
+              "AA": 0,
+              "Aa": 0.5,
+              "aa": 0.5
+            },
+            "phenotype": {
+              "dominant": 0.5,
+              "recessive": 0.5
+            },
+            "genotypeSum": 1,
+            "phenotypeSum": 1
+          },
+          {
+            "cross": "aa×aa",
+            "gameteTypes": [
+              1,
+              1
+            ],
+            "genotype": {
+              "AA": 0,
+              "Aa": 0,
+              "aa": 1
+            },
+            "phenotype": {
+              "dominant": 0,
+              "recessive": 1
+            },
+            "genotypeSum": 1,
+            "phenotypeSum": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "SCI-003",
+      "name": "AA×aa 后代全部为 Aa",
+      "status": "passed",
+      "evidence": {}
+    },
+    {
+      "id": "SCI-004",
+      "name": "Aa×Aa 基因型 1:2:1、完全显性表型 3:1",
+      "status": "passed",
+      "evidence": {}
+    },
+    {
+      "id": "SCI-005",
+      "name": "Punnett 单元格聚合与理论汇总一致",
+      "status": "passed",
+      "evidence": {}
+    },
+    {
+      "id": "SCI-006",
+      "name": "世代标签只绑定明确预设",
+      "status": "passed",
+      "evidence": {}
+    },
+    {
+      "id": "STAT-001",
+      "name": "固定种子可复现",
+      "status": "passed",
+      "evidence": {
+        "seed": 20260713,
+        "firstTen": [
+          "AA",
+          "aa",
+          "Aa",
+          "Aa",
+          "Aa",
+          "Aa",
+          "AA",
+          "Aa",
+          "aa",
+          "aa"
+        ]
+      }
+    },
+    {
+      "id": "STAT-002",
+      "name": "每个 trial 配子来源、基因型和表型 identity 一致",
+      "status": "passed",
+      "evidence": {}
+    },
+    {
+      "id": "STAT-003",
+      "name": "批量 trial 计数与表型同源",
+      "status": "passed",
+      "evidence": {
+        "sampleSize": 100
+      }
+    },
+    {
+      "id": "PRED-001",
+      "name": "比例归一化门禁接受等价比并拒绝错误比",
+      "status": "passed",
+      "evidence": {}
+    },
+    {
+      "id": "STATE-001",
+      "name": "运行后复位回到同一基线",
+      "status": "passed",
+      "evidence": {}
+    }
+  ]
+}

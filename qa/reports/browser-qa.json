@@ -1,0 +1,143 @@
+{
+  "project_id": "bio-b2-c01-mendel-segregation",
+  "version": "0.1.0",
+  "tested_at": "2026-07-13T05:09:33+08:00",
+  "target": "http://127.0.0.1:5202/",
+  "server": {
+    "command": "vite preview --host 127.0.0.1 --port 5202 --strictPort",
+    "port": 5202,
+    "strict_port": true
+  },
+  "browser": {
+    "provider": "Codex in-app Browser",
+    "session": "mendel-segregation-v010-qa",
+    "console_errors": 0,
+    "console_warnings": 0,
+    "page_title": "分离定律实验室"
+  },
+  "viewports": [
+    {
+      "requested": [1920, 1080],
+      "measured_layout_viewport": [1920, 1080],
+      "page": [1920, 1080],
+      "horizontal_overflow_px": 0,
+      "minimum_button_height_px": 44,
+      "status": "passed",
+      "screenshots": [
+        "qa/screenshots/desktop-1920x1080-initial.png",
+        "qa/screenshots/desktop-1920x1080-after-100.png"
+      ]
+    },
+    {
+      "requested": [1366, 768],
+      "measured_layout_viewport": [1366, 768],
+      "page": [1366, 768],
+      "horizontal_overflow_px": 0,
+      "minimum_button_height_px": 44,
+      "status": "passed",
+      "screenshot": "qa/screenshots/laptop-1366x768.png"
+    },
+    {
+      "requested": [1024, 768],
+      "measured_layout_viewport": [1009, 768],
+      "page": [1009, 2441],
+      "horizontal_overflow_px": 0,
+      "minimum_button_height_px": 44,
+      "status": "passed",
+      "screenshot": "qa/screenshots/tablet-1024x768.png",
+      "note": "垂直滚动条占用 15 px；三栏按断点重排，无横向滚动。"
+    },
+    {
+      "requested": [390, 844],
+      "measured_layout_viewport": [375, 844],
+      "page": [375, 4168],
+      "horizontal_overflow_px": 0,
+      "minimum_button_height_px": 44,
+      "status": "passed",
+      "screenshot": "qa/screenshots/mobile-390x844.png",
+      "note": "浏览器滚动条占用 15 px；内容单列堆叠，顶栏三项操作保留。"
+    }
+  ],
+  "flows": [
+    {
+      "id": "BQA-001",
+      "name": "预测门禁",
+      "status": "passed",
+      "evidence": "F2 预设下提交 1:2:1 与 3:1 后理论区解锁；切换自定义亲本后重新锁定。"
+    },
+    {
+      "id": "BQA-002",
+      "name": "固定种子批量抽样",
+      "status": "passed",
+      "evidence": {
+        "seed": 20260713,
+        "sample_size": 100,
+        "observed_genotype": {
+          "AA": 23,
+          "Aa": 50,
+          "aa": 27
+        },
+        "observed_phenotype": {
+          "dominant": 73,
+          "recessive": 27
+        },
+        "theory_genotype_percent": [25, 50, 25],
+        "theory_phenotype_percent": [75, 25]
+      }
+    },
+    {
+      "id": "BQA-003",
+      "name": "trial identity 与动画提交同步",
+      "status": "passed",
+      "evidence": "动画进行中 active=true、total=0、recent=0；暂停保持不提交，继续后一次性提交为 total=1、recent=1。"
+    },
+    {
+      "id": "BQA-004",
+      "name": "P 到 F1 预设",
+      "status": "passed",
+      "evidence": "AA×aa 显示 F1、唯一 A/a 配子、1 个 Punnett 结果格与 0:1:0 基因型比。"
+    },
+    {
+      "id": "BQA-005",
+      "name": "自定义亲本与动态方格",
+      "status": "passed",
+      "evidence": "Aa×aa 标记为后代，生成 2 个结果格，不误称 F1/F2。"
+    },
+    {
+      "id": "BQA-006",
+      "name": "播放门禁与时间轴",
+      "status": "passed",
+      "evidence": "未提交预测时播放在形成配子阶段自动暂停并显示解释；上一步、下一步可用。"
+    },
+    {
+      "id": "BQA-007",
+      "name": "统计视图同源",
+      "status": "passed",
+      "evidence": "基因型切换表型后显示 73:27，样本总数仍为 100。"
+    },
+    {
+      "id": "BQA-008",
+      "name": "科学依据对话框",
+      "status": "passed",
+      "evidence": "移动端可打开和关闭，定义、限制与来源链接完整。"
+    }
+  ],
+  "accessibility": {
+    "button_count": 26,
+    "unlabeled_button_count": 0,
+    "live_region_count": 2,
+    "dialog_count": 1,
+    "focus_visible_rule": true,
+    "prefers_reduced_motion_rule": true
+  },
+  "screenshots_checked": [
+    "qa/screenshots/desktop-1920x1080-initial.png",
+    "qa/screenshots/desktop-1920x1080-after-100.png",
+    "qa/screenshots/laptop-1366x768.png",
+    "qa/screenshots/tablet-1024x768.png",
+    "qa/screenshots/mobile-390x844.png"
+  ],
+  "errors": [],
+  "warnings": [],
+  "valid": true
+}

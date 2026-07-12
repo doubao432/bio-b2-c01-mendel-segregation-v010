@@ -1,0 +1,8 @@
+{
+  "project_id": "bio-b2-c01-mendel-segregation",
+  "version": "0.1.0",
+  "build_id": "20260713a",
+  "cache_name": "bio-b2-c01-mendel-segregation-v0.1.0-20260713a",
+  "dimension": "2D",
+  "model_scope": "idealized-single-locus-complete-dominance"
+}
