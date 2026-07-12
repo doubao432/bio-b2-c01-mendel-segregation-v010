@@ -22,5 +22,6 @@
 
 ### 发布状态
 
-- `dist/` 审计通过；staging 将在最终报告同步后重建并复审。
-- 按 `supervisor_serial_after_qa` 策略，公开仓库、GitHub Pages 和正式 `releases/` 仅在获得 release 通道后执行。
+- `dist/` 与 staging 均已审计通过，staging 为 10 个文件、13 项结构、0 error/0 warning。
+- 总司令停止发布指令到达前，公开源码仓库 `main` 已首次推送：`https://github.com/doubao432/bio-b2-c01-mendel-segregation-v010`。
+- 已释放 `browserqa` 和 `release`；未创建 `gh-pages`、未启用 Pages、未写正式 `releases/`，等待总司令验收和后续协调。

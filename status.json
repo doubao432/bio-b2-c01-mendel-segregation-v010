@@ -1,8 +1,8 @@
 {
   "project_id": "bio-b2-c01-mendel-segregation",
   "state": "release_ready",
-  "phase": "release-queue",
-  "message": "browserqa已释放；0.1.0 staging复审通过，等待串行release通道",
+  "phase": "supervisor-review",
+  "message": "已释放release通道；等待总司令验收。协调消息到达前已推送公开源码仓库main，尚未创建gh-pages、启用Pages或写正式releases",
   "progress": 90,
   "batch_id": "B001",
   "queue_order": 2,
@@ -10,7 +10,7 @@
   "lane": "lightwork",
   "thread_id": "019f5808-7d41-7bd0-8f07-1f3d0a77c6be",
   "created_at": "2026-07-12T20:29:00.759794+00:00",
-  "updated_at": "2026-07-12T21:12:33.803494+00:00",
+  "updated_at": "2026-07-12T21:13:36.190067+00:00",
   "history": [
     {
       "at": "2026-07-12T20:29:00.759812+00:00",
@@ -52,11 +52,18 @@
       "phase": "release-queue",
       "message": "browserqa已释放；0.1.0 staging复审通过，等待串行release通道",
       "progress": 90
+    },
+    {
+      "at": "2026-07-12T21:13:36.190071+00:00",
+      "state": "release_ready",
+      "phase": "supervisor-review",
+      "message": "已释放release通道；等待总司令验收。协调消息到达前已推送公开源码仓库main，尚未创建gh-pages、启用Pages或写正式releases",
+      "progress": 90
     }
   ],
   "qa": {
     "report": "E:\\keyan project\\基于AI构建3d模型赋能教学\\model-projects\\bio-b2-c01-mendel-segregation\\qa\\reports\\release-audit.json",
-    "registered_at": "2026-07-12T21:12:33.803482+00:00"
+    "registered_at": "2026-07-12T21:13:36.190055+00:00"
   },
   "release": {}
 }
