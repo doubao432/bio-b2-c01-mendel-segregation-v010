@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project_id": "bio-b2-c01-mendel-segregation",
-  "tested_at": "2026-07-12T21:43:57.559889+00:00",
+  "tested_at": "2026-07-12T21:47:39.847873+00:00",
   "workspace_root": "E:\\keyan project\\基于AI构建3d模型赋能教学\\model-projects\\bio-b2-c01-mendel-segregation",
   "local_url": "http://127.0.0.1:5202/",
   "standalone_html_policy": "required",
@@ -68,36 +68,7 @@
       ]
     }
   },
-  "http_smoke": {
-    "url": "http://127.0.0.1:5202/",
-    "started_temporary_server": true,
-    "index_status": 200,
-    "index_matches_dist": true,
-    "resources": [
-      {
-        "path": "./favicon.svg",
-        "status": 200,
-        "bytes": 230
-      },
-      {
-        "path": "./app.webmanifest",
-        "status": 200,
-        "bytes": 194
-      },
-      {
-        "path": "./assets/index-DfyyKQoq.js",
-        "status": 200,
-        "bytes": 229303
-      },
-      {
-        "path": "./assets/index-C9ryjRX5.css",
-        "status": 200,
-        "bytes": 25810
-      }
-    ],
-    "valid": true,
-    "errors": []
-  },
+  "http_smoke": null,
   "errors": [],
   "valid": true,
   "passed": true
