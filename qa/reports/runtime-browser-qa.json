@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "project_id": "bio-b2-c01-mendel-segregation",
+  "version": "0.1.0",
+  "tested_at": "2026-07-12T21:40:01.973339+00:00",
+  "runtime_delivery_report": "qa/runtime-delivery.json",
+  "runtime_delivery_valid": true,
+  "standalone": {
+    "path": "分离定律_离线交互程序.html",
+    "bytes": 256038,
+    "external_script_count": 0,
+    "external_stylesheet_count": 0,
+    "source_jsx_reference": false,
+    "service_worker_registration": false,
+    "self_contained": true
+  },
+  "launcher_security": {
+    "legacy_serve_powershell_absent": true,
+    "legacy_stop_powershell_absent": true,
+    "visible_python_server": true,
+    "bind_address": "127.0.0.1",
+    "port": 5202,
+    "supports_no_open_for_in_app_qa": true,
+    "hidden_or_download_behavior": false,
+    "stop_requires_pid_and_command_line_ownership": true,
+    "start_http_status": 200,
+    "start_pid_matched_runtime_pid": true,
+    "stop_removed_owned_process": true,
+    "stop_removed_pid_file": true,
+    "port_released_after_test": true
+  },
+  "in_app_browser": {
+    "provider": "Codex in-app Browser",
+    "external_chrome_used": false,
+    "test_tabs_finalized": true,
+    "temporary_server_stopped": true,
+    "runtime_http": {
+      "url": "http://127.0.0.1:5202/",
+      "title": "分离定律实验室",
+      "not_blank": true,
+      "framework_overlay": false,
+      "console_errors": 0,
+      "console_warnings": 0,
+      "horizontal_overflow": false
+    },
+    "standalone_file_equivalent": {
+      "note": "Codex internal browser security policy blocks file:// navigation and forbids alternate-browser workarounds. The exact self-contained HTML was therefore served unchanged over loopback for automated interaction, while static validation proved it has zero external scripts/styles.",
+      "title": "分离定律实验室",
+      "not_blank": true,
+      "framework_overlay": false,
+      "console_errors": 0,
+      "console_warnings": 0,
+      "prediction_matches": 2,
+      "sample_size": 100,
+      "observed_counts": [
+        {"genotype": "AA", "count": 23},
+        {"genotype": "Aa", "count": 50},
+        {"genotype": "aa", "count": 27}
+      ],
+      "stage": "统计验证"
+    }
+  },
+  "screenshots": [
+    "qa/screenshots/runtime-http-5202.png",
+    "qa/screenshots/runtime-offline-standalone-after100.png"
+  ],
+  "grandfathered_ui": {
+    "do_not_rebuild": true,
+    "classroom_layout_gate_exempt": true,
+    "reason": "User explicitly froze the completed 0.1.0 UI; the new classroom layout gate is not retroactive for this project."
+  },
+  "errors": [],
+  "valid": true
+}

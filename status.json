@@ -1,8 +1,8 @@
 {
   "project_id": "bio-b2-c01-mendel-segregation",
   "state": "released",
-  "phase": "online-release-complete",
-  "message": "GitHub Pages已构建；8项关键资源HTTP 200且SHA256匹配staging；线上浏览器核心流与console 0/0通过；正式0.1.0 release已审计固化",
+  "phase": "runtime-delivery-safety-closure",
+  "message": "0.1.0与线上地址冻结；运行交付valid；仅使用可见Python 127.0.0.1启动器并支持--no-open内部浏览器QA；旧PowerShell脚本已删除；课堂单屏门禁按do_not_rebuild grandfathered豁免",
   "progress": 100,
   "batch_id": "B001",
   "queue_order": 2,
@@ -10,7 +10,7 @@
   "lane": "lightwork",
   "thread_id": "019f5808-7d41-7bd0-8f07-1f3d0a77c6be",
   "created_at": "2026-07-12T20:29:00.759794+00:00",
-  "updated_at": "2026-07-12T21:22:39.997135+00:00",
+  "updated_at": "2026-07-12T21:42:24.421079+00:00",
   "history": [
     {
       "at": "2026-07-12T20:29:00.759812+00:00",
@@ -66,11 +66,36 @@
       "phase": "online-release-complete",
       "message": "GitHub Pages已构建；8项关键资源HTTP 200且SHA256匹配staging；线上浏览器核心流与console 0/0通过；正式0.1.0 release已审计固化",
       "progress": 100
+    },
+    {
+      "at": "2026-07-12T21:40:43.809840+00:00",
+      "state": "released",
+      "phase": "online-release-complete-runtime-revalidated",
+      "message": "保留既有发布；安全版可运行交付已复验，课堂界面按excluded-projects do_not_rebuild/grandfather_existing_ui豁免，不追溯重建",
+      "progress": 100
+    },
+    {
+      "at": "2026-07-12T21:42:24.421082+00:00",
+      "state": "released",
+      "phase": "runtime-delivery-safety-closure",
+      "message": "0.1.0与线上地址冻结；运行交付valid；仅使用可见Python 127.0.0.1启动器并支持--no-open内部浏览器QA；旧PowerShell脚本已删除；课堂单屏门禁按do_not_rebuild grandfathered豁免",
+      "progress": 100
     }
   ],
   "qa": {
-    "report": "E:\\keyan project\\基于AI构建3d模型赋能教学\\model-projects\\bio-b2-c01-mendel-segregation\\qa\\reports\\online-release-qa.json",
-    "registered_at": "2026-07-12T21:22:39.997115+00:00"
+    "report": "E:\\keyan project\\基于AI构建3d模型赋能教学\\model-projects\\bio-b2-c01-mendel-segregation\\qa\\runtime-delivery.json",
+    "registered_at": "2026-07-12T21:42:24.421051+00:00",
+    "runtime_delivery": {
+      "report": "E:\\keyan project\\基于AI构建3d模型赋能教学\\model-projects\\bio-b2-c01-mendel-segregation\\qa\\runtime-delivery.json",
+      "validated_at": "2026-07-12T21:42:24.421075+00:00",
+      "local_url": "http://127.0.0.1:5202/"
+    },
+    "classroom_layout": {
+      "exempt": true,
+      "policy": "do_not_rebuild",
+      "reason": "用户明确表示已有完成版本，不再重做；后续改做其他未完成模型",
+      "source": "E:\\keyan project\\基于AI构建3d模型赋能教学\\model-factory\\control\\excluded-projects.json"
+    }
   },
   "release": {}
 }

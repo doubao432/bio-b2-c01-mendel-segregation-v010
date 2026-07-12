@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "project_id": "bio-b2-c01-mendel-segregation",
+  "tested_at": "2026-07-12T21:43:57.559889+00:00",
+  "workspace_root": "E:\\keyan project\\基于AI构建3d模型赋能教学\\model-projects\\bio-b2-c01-mendel-segregation",
+  "local_url": "http://127.0.0.1:5202/",
+  "standalone_html_policy": "required",
+  "qa_browser_surface": "codex_in_app_browser",
+  "qa_server_arguments": [
+    "--no-open"
+  ],
+  "qa_cleanup_required": true,
+  "external_chrome_qa_allowed": false,
+  "checks": {
+    "production_entry": {
+      "path": "E:\\keyan project\\基于AI构建3d模型赋能教学\\model-projects\\bio-b2-c01-mendel-segregation\\dist\\index.html",
+      "present": true,
+      "bytes": 829
+    },
+    "launch_entry": {
+      "path": "E:\\keyan project\\基于AI构建3d模型赋能教学\\model-projects\\bio-b2-c01-mendel-segregation\\启动程序.cmd",
+      "present": true,
+      "bytes": 198
+    },
+    "stop_entry": {
+      "path": "E:\\keyan project\\基于AI构建3d模型赋能教学\\model-projects\\bio-b2-c01-mendel-segregation\\停止程序.cmd",
+      "present": true,
+      "bytes": 196
+    },
+    "run_guide": {
+      "path": "E:\\keyan project\\基于AI构建3d模型赋能教学\\model-projects\\bio-b2-c01-mendel-segregation\\运行说明.md",
+      "present": true,
+      "bytes": 1404
+    },
+    "serve_script": {
+      "path": "E:\\keyan project\\基于AI构建3d模型赋能教学\\model-projects\\bio-b2-c01-mendel-segregation\\tools\\serve_local.py",
+      "present": true,
+      "bytes": 2353
+    },
+    "stop_script": {
+      "path": "E:\\keyan project\\基于AI构建3d模型赋能教学\\model-projects\\bio-b2-c01-mendel-segregation\\tools\\stop_local.py",
+      "present": true,
+      "bytes": 1497
+    },
+    "launcher_contract": {
+      "calls_serve_script": true,
+      "does_not_use_powershell_bypass": true,
+      "does_not_build_on_launch": true,
+      "uses_contract_port": true,
+      "binds_loopback_only": true,
+      "supports_no_open_for_in_app_qa": true,
+      "serves_prebuilt_dist": true,
+      "has_no_hidden_or_download_behavior": true,
+      "stop_requires_pid_command_line_ownership": true,
+      "valid": true
+    },
+    "standalone_html": {
+      "policy": "required",
+      "pattern": "*离线*.html",
+      "candidates": [
+        {
+          "path": "E:\\keyan project\\基于AI构建3d模型赋能教学\\model-projects\\bio-b2-c01-mendel-segregation\\分离定律_离线交互程序.html",
+          "bytes": 256038,
+          "external_scripts": [],
+          "external_styles": [],
+          "valid": true
+        }
+      ]
+    }
+  },
+  "http_smoke": {
+    "url": "http://127.0.0.1:5202/",
+    "started_temporary_server": true,
+    "index_status": 200,
+    "index_matches_dist": true,
+    "resources": [
+      {
+        "path": "./favicon.svg",
+        "status": 200,
+        "bytes": 230
+      },
+      {
+        "path": "./app.webmanifest",
+        "status": 200,
+        "bytes": 194
+      },
+      {
+        "path": "./assets/index-DfyyKQoq.js",
+        "status": 200,
+        "bytes": 229303
+      },
+      {
+        "path": "./assets/index-C9ryjRX5.css",
+        "status": 200,
+        "bytes": 25810
+      }
+    ],
+    "valid": true,
+    "errors": []
+  },
+  "errors": [],
+  "valid": true,
+  "passed": true
+}

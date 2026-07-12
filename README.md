@@ -4,6 +4,8 @@
 
 在线版本：https://doubao432.github.io/bio-b2-c01-mendel-segregation-v010/
 
+无需安装即可运行：双击 `分离定律_离线交互程序.html`；也可双击 `启动程序.cmd` 后访问 `http://127.0.0.1:5202/`，使用完双击 `停止程序.cmd`。
+
 ## 本地运行
 
 ```powershell

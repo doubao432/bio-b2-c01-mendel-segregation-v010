@@ -84,6 +84,16 @@
 - 在线桌面 1366×768 无横向溢出；移动 390×844 无横向溢出，24 个可见按钮最小高度 44 px。
 - 证据：`qa/reports/online-release-qa.json` 与 `qa/screenshots/online-*.png`。
 
+## 本地可运行程序门禁追补
+
+- `dist/index.html` 与全部相对运行资产存在；统一 HTTP 冒烟返回 200，首页与 dist 完全一致。
+- `分离定律_离线交互程序.html` 为 256,038 B，自包含 CSS/JavaScript/图标，外部脚本与样式引用均为 0。
+- 用户一键入口为 `启动程序.cmd` / `停止程序.cmd`；实现只使用可见 Python 服务器，绑定 `127.0.0.1:5202`，无下载、隐藏后台或自动换端口。
+- 停止器同时验证 `.runtime/server.pid` 与进程命令行中的本项目 `serve_local.py`，不终止归属不明的进程。
+- 自动化 QA 使用 `python tools/serve_local.py --no-open` 与 Codex 内部浏览器，禁止污染用户外部 Chrome；结束时关闭测试页、停止服务器并清理 PID。
+- `qa/runtime-delivery.json`：`valid=true`；补充证据：`qa/reports/runtime-browser-qa.json`。
+- 项目按控制面登记为 `do_not_rebuild / grandfather_existing_ui`，新课堂单屏门禁不追溯重构已完成的 0.1.0。
+
 ## staging 门禁
 
 - [x] `dist/` 使用相对路径，适配 GitHub Pages 子路径。

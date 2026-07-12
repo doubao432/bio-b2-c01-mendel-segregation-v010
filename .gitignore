@@ -1,5 +1,7 @@
 node_modules/
 dist/
 logs/
+.runtime/
+__pycache__/
 public/structure-manifest.json
 *.log

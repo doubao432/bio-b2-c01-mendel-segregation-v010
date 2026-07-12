@@ -27,3 +27,12 @@
 - 在线 8 个关键资源 HTTP 200 且 SHA256 与 staging 一致；Pages 版本 0.1.0、结构数 13、缓存键正确。
 - 在线真实浏览器复测页面非空、控制台 0/0；预测 `1:2:1 / 3:1` 正确解锁，固定种子 100 次结果为 23/50/27。
 - 正式包已冻结到 `releases/bio-b2-c01-mendel-segregation/0.1.0/`，附线上 QA、发布元数据和审计报告。
+
+### 本地运行与安全收尾
+
+- 新增可直接双击的 `分离定律_离线交互程序.html`，内联 CSS、JavaScript 与图标，外部脚本/样式引用为 0。
+- 新增 `启动程序.cmd`、`停止程序.cmd`、`运行说明.md` 与项目内 Python 启停器；固定绑定 `127.0.0.1:5202`，不下载、不隐藏运行、不自动换端口。
+- 删除旧 `serve-local.ps1` / `stop-local.ps1`，不要求用户添加杀毒白名单。
+- 自动化 QA 使用 `--no-open` 和 Codex 内部浏览器，不再打开外部 Chrome；测试页、临时服务器、PID 与资源锁均已清理。
+- `qa/runtime-delivery.json` 为 `valid=true`；停止器的 PID+命令行归属门禁为 true。
+- 用户已冻结 0.1.0；项目状态登记为 `released / do_not_rebuild / grandfathered`，新课堂单屏门禁不追溯重做既有界面。

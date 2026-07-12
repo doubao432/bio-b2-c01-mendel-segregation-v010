@@ -8,7 +8,7 @@
 - contract port：`5202`，必须 `--strictPort`
 - release repo：`bio-b2-c01-mendel-segregation-v010`
 - release policy：`supervisor_serial_after_qa`
-- 当前状态：`released`。总司令验收后分配唯一 release 通道，GitHub Pages、线上资源回读、线上真实浏览器 QA 与正式 release 固化均已完成。
+- 当前状态：`released / do_not_rebuild / grandfathered`。0.1.0 与线上地址冻结；新增运行交付只做本地安全入口，不重构既有课堂界面。新希沃单屏门禁按控制面 `grandfather_existing_ui` 豁免，不追溯要求重做。
 
 ## 已完成
 
@@ -21,6 +21,9 @@
 - 源码仓库：`https://github.com/doubao432/bio-b2-c01-mendel-segregation-v010`。
 - 在线地址：`https://doubao432.github.io/bio-b2-c01-mendel-segregation-v010/`。
 - 正式本地包：`releases/bio-b2-c01-mendel-segregation/0.1.0/`。
+- 直接双击离线入口：`分离定律_离线交互程序.html`。
+- 一键 HTTP 入口：`启动程序.cmd`；停止：`停止程序.cmd`；固定地址：`http://127.0.0.1:5202/`。
+- 安全启动实现：`tools/serve_local.py` / `tools/stop_local.py`；旧 `serve-local.ps1` / `stop-local.ps1` 已删除。
 
 ## 关键证据
 
@@ -31,6 +34,8 @@
 - 视觉账本：`qa/fidelity-ledger.md`
 - 关键截图：`qa/screenshots/`
 - 线上发布 QA：`qa/reports/online-release-qa.json`
+- 运行交付硬门禁：`qa/runtime-delivery.json`（`valid=true`）
+- 本地运行浏览器与安全证据：`qa/reports/runtime-browser-qa.json`
 - 科学来源：`docs/scientific-3d/source-register.md`
 
 ## 可复现命令
@@ -43,6 +48,8 @@ npm run preview
 
 本地地址：`http://127.0.0.1:5202/`。
 
+用户无需执行 npm 命令：可直接双击离线 HTML，或双击 `启动程序.cmd`。自动化 QA 禁止调用会打开系统浏览器的用户启动路径，只能使用 `python tools/serve_local.py --no-open` 与 Codex 内部浏览器；完成后必须关闭测试页、停止服务器并清理 PID。
+
 ## 当前门禁结果
 
 - 科学正确性：通过。
@@ -53,11 +60,14 @@ npm run preview
 - 本地发布包：通过。
 - 公开仓库/Pages/线上回读：通过；8 个关键资源 HTTP 200 且与 staging SHA256 一致。
 - 线上浏览器核心流：通过；页面非空、控制台 0/0、预测门禁与固定种子 100 次抽样均正确。
+- 本地运行交付：通过；`dist/index.html`、Python 启停脚本、运行说明和真正自包含离线 HTML 齐全，5202 HTTP 冒烟与内部浏览器主交互通过。
+- 启停安全：通过；只绑定回环地址，无隐藏/下载行为，停止器要求 PID+命令行归属双重确认。
+- 课堂单屏新门禁：按 `do_not_rebuild / grandfather_existing_ui` 豁免，不重做既有 0.1.0。
 
 ## 后续维护
 
 1. 冻结 0.1.0 的源码提交、Pages 提交、缓存键、正式 release 和线上地址。
-2. 新需求从 0.1.0 分支为新语义版本，不覆盖本目录、`gh-pages` 稳定提交或缓存键。
+2. 不对现有 0.1.0 做课堂界面重构或功能追加；若用户未来明确开启新版本，再从冻结基线另行分支。
 3. 任何科学或交互修正先更新规格与 decision log，再执行全量自动测试、本地浏览器 QA、独立 staging 和线上复测。
 
 ## 残余风险
