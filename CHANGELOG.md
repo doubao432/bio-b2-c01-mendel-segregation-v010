@@ -23,5 +23,7 @@
 ### 发布状态
 
 - `dist/` 与 staging 均已审计通过，staging 为 10 个文件、13 项结构、0 error/0 warning。
-- 总司令停止发布指令到达前，公开源码仓库 `main` 已首次推送：`https://github.com/doubao432/bio-b2-c01-mendel-segregation-v010`。
-- 已释放 `browserqa` 和 `release`；未创建 `gh-pages`、未启用 Pages、未写正式 `releases/`，等待总司令验收和后续协调。
+- 总司令验收通过并分配唯一 release 通道后，已发布独立仓库与 GitHub Pages：`https://doubao432.github.io/bio-b2-c01-mendel-segregation-v010/`。
+- 在线 8 个关键资源 HTTP 200 且 SHA256 与 staging 一致；Pages 版本 0.1.0、结构数 13、缓存键正确。
+- 在线真实浏览器复测页面非空、控制台 0/0；预测 `1:2:1 / 3:1` 正确解锁，固定种子 100 次结果为 23/50/27。
+- 正式包已冻结到 `releases/bio-b2-c01-mendel-segregation/0.1.0/`，附线上 QA、发布元数据和审计报告。

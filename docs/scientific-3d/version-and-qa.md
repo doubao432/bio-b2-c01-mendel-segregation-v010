@@ -4,7 +4,7 @@
 
 | 版本 | 主要目标 | 源版本 | 本地输出 | 在线地址 | 状态 |
 | --- | --- | --- | --- | --- | --- |
-| 0.1.0 | 首个可运行的分离定律 2D 交互模拟器 | 新项目 | `dist/` 与 `release-staging/bio-b2-c01-mendel-segregation/0.1.0/` | 获得 release 通道后填写 | 本地 QA 通过 |
+| 0.1.0 | 首个可运行的分离定律 2D 交互模拟器 | 新项目 | `releases/bio-b2-c01-mendel-segregation/0.1.0/` | https://doubao432.github.io/bio-b2-c01-mendel-segregation-v010/ | 已发布 |
 
 ## 当前版本 0.1.0
 
@@ -70,6 +70,20 @@
 
 性能数据见 `qa/reports/performance.json`。本地计时用于回归基线，不等同于公网真实用户性能。
 
+## 线上发布验收
+
+- 独立仓库：https://github.com/doubao432/bio-b2-c01-mendel-segregation-v010
+- GitHub Pages：https://doubao432.github.io/bio-b2-c01-mendel-segregation-v010/
+- 源码提交：`a4c0cf4aebd4cdc7371a60fbf8fe228da2343ac9`
+- Pages 提交：`e6f935bd4b9e3231d3cc0f7768a95756c7f27e4b`
+- Pages 构建状态：`built`。
+- `index.html`、CSS、JS、`version.json`、`app.webmanifest`、`favicon.svg`、`sw.js`、`structure-manifest.json` 均为 HTTP 200，且 SHA256 与 staging 一致。
+- 在线版本为 `0.1.0`，缓存键为 `bio-b2-c01-mendel-segregation-v0.1.0-20260713a`，结构数为 13。
+- 真实浏览器：页面标题正确、主界面非空、无框架错误覆盖层、console error/warning=0/0。
+- 在线核心流：输入 `1:2:1 / 3:1` 后预测吻合并解锁；固定种子 20260713 运行 100 次得到 `AA=23、Aa=50、aa=27`，累计 100。
+- 在线桌面 1366×768 无横向溢出；移动 390×844 无横向溢出，24 个可见按钮最小高度 44 px。
+- 证据：`qa/reports/online-release-qa.json` 与 `qa/screenshots/online-*.png`。
+
 ## staging 门禁
 
 - [x] `dist/` 使用相对路径，适配 GitHub Pages 子路径。
@@ -79,12 +93,12 @@
 - [x] 本地 HTTP 使用端口 5202 与 `--strictPort`。
 - [x] 已获得 browserqa 通道并完成真实浏览器测试。
 - [x] 机器可读 QA、5 张关键截图、项目 changelog 与 handoff 已生成。
-- [ ] 获得 release 通道后才写正式 `releases/` 并创建公开仓库。
-- [ ] 公开发布后回读 HTML、JS、CSS、JSON、`sw.js` 并用真实浏览器复测。
+- [x] 获得唯一 release 通道后写正式 `releases/` 并使用独立公开仓库。
+- [x] 公开发布后回读 HTML、JS、CSS、JSON、`sw.js` 并用真实浏览器复测。
 
 ## 残余风险
 
 - 这是理想单基因完全显性模型，不能据此解释真实复杂性状。
 - 100 次固定种子抽样得到 23:50:27，是随机样本，不应被误称为必然等于 25:50:25。
 - Service Worker 更新依赖 cache key；后续版本必须生成新的独立 key 和发布目录。
-- 公网地址与正式 release 目录在 release 通道和线上回读完成前保持“未发布”，不得伪造。
+- 当前 0.1.0 已冻结；任何后续修订必须使用新版本、缓存键、staging、正式 release 和线上构建，不覆盖本版。

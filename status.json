@@ -1,16 +1,16 @@
 {
   "project_id": "bio-b2-c01-mendel-segregation",
-  "state": "release_ready",
-  "phase": "supervisor-review",
-  "message": "已释放release通道；等待总司令验收。协调消息到达前已推送公开源码仓库main，尚未创建gh-pages、启用Pages或写正式releases",
-  "progress": 90,
+  "state": "released",
+  "phase": "online-release-complete",
+  "message": "GitHub Pages已构建；8项关键资源HTTP 200且SHA256匹配staging；线上浏览器核心流与console 0/0通过；正式0.1.0 release已审计固化",
+  "progress": 100,
   "batch_id": "B001",
   "queue_order": 2,
   "resource_class": "L1",
   "lane": "lightwork",
   "thread_id": "019f5808-7d41-7bd0-8f07-1f3d0a77c6be",
   "created_at": "2026-07-12T20:29:00.759794+00:00",
-  "updated_at": "2026-07-12T21:13:36.190067+00:00",
+  "updated_at": "2026-07-12T21:22:39.997135+00:00",
   "history": [
     {
       "at": "2026-07-12T20:29:00.759812+00:00",
@@ -59,11 +59,18 @@
       "phase": "supervisor-review",
       "message": "已释放release通道；等待总司令验收。协调消息到达前已推送公开源码仓库main，尚未创建gh-pages、启用Pages或写正式releases",
       "progress": 90
+    },
+    {
+      "at": "2026-07-12T21:22:39.997140+00:00",
+      "state": "released",
+      "phase": "online-release-complete",
+      "message": "GitHub Pages已构建；8项关键资源HTTP 200且SHA256匹配staging；线上浏览器核心流与console 0/0通过；正式0.1.0 release已审计固化",
+      "progress": 100
     }
   ],
   "qa": {
-    "report": "E:\\keyan project\\基于AI构建3d模型赋能教学\\model-projects\\bio-b2-c01-mendel-segregation\\qa\\reports\\release-audit.json",
-    "registered_at": "2026-07-12T21:13:36.190055+00:00"
+    "report": "E:\\keyan project\\基于AI构建3d模型赋能教学\\model-projects\\bio-b2-c01-mendel-segregation\\qa\\reports\\online-release-qa.json",
+    "registered_at": "2026-07-12T21:22:39.997115+00:00"
   },
   "release": {}
 }

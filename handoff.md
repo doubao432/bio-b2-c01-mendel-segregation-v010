@@ -8,7 +8,7 @@
 - contract port：`5202`，必须 `--strictPort`
 - release repo：`bio-b2-c01-mendel-segregation-v010`
 - release policy：`supervisor_serial_after_qa`
-- 当前状态：`release_ready / supervisor-review`。本地 QA 与 staging 复审完成，`browserqa` 和 `release` 均已释放。总司令停止发布指令到达前，公开源码仓库 `main` 已完成首次推送；尚未创建 `gh-pages`、启用 Pages 或写正式 `releases/`。
+- 当前状态：`released`。总司令验收后分配唯一 release 通道，GitHub Pages、线上资源回读、线上真实浏览器 QA 与正式 release 固化均已完成。
 
 ## 已完成
 
@@ -18,7 +18,9 @@
 - Codex in-app Browser 完成四档视口和 8 条关键交互流；控制台 error/warning=0/0。
 - 5 张关键截图、视觉忠实度账本、性能、浏览器、构建、静态审计机器报告完整。
 - `dist/` 包含相对路径、版本文件、结构清单、manifest、favicon、Service Worker 与 `.nojekyll`。
-- 源码仓库：`https://github.com/doubao432/bio-b2-c01-mendel-segregation-v010`，仅有 `main`；后续发布已按总司令指令停止。
+- 源码仓库：`https://github.com/doubao432/bio-b2-c01-mendel-segregation-v010`。
+- 在线地址：`https://doubao432.github.io/bio-b2-c01-mendel-segregation-v010/`。
+- 正式本地包：`releases/bio-b2-c01-mendel-segregation/0.1.0/`。
 
 ## 关键证据
 
@@ -28,6 +30,7 @@
 - 静态发布审计：`qa/reports/release-audit.json`
 - 视觉账本：`qa/fidelity-ledger.md`
 - 关键截图：`qa/screenshots/`
+- 线上发布 QA：`qa/reports/online-release-qa.json`
 - 科学来源：`docs/scientific-3d/source-register.md`
 
 ## 可复现命令
@@ -48,15 +51,14 @@ npm run preview
 - 视觉忠实度：4.89/5，通过。
 - 响应式、触控与可访问性：通过。
 - 本地发布包：通过。
-- 公开仓库/Pages/线上回读：尚未执行，必须先获得 release 通道。
+- 公开仓库/Pages/线上回读：通过；8 个关键资源 HTTP 200 且与 staging SHA256 一致。
+- 线上浏览器核心流：通过；页面非空、控制台 0/0、预测门禁与固定种子 100 次抽样均正确。
 
-## 下一步（有 release 通道后）
+## 后续维护
 
-1. 等待总司令验收并重新协调唯一 `release` 通道；当前线程不得自行继续发布。
-2. 从审计后的 staging 发布 `gh-pages`，启用 GitHub Pages。
-3. 回读线上 HTML、JS、CSS、JSON、manifest、favicon、`sw.js` 和结构清单，全部要求 HTTP 200。
-4. 再次申请 browserqa，真实浏览器验证线上核心交互和控制台。
-5. 线上门禁通过后才写 `releases/bio-b2-c01-mendel-segregation/0.1.0/`，更新状态为 `released`。
+1. 冻结 0.1.0 的源码提交、Pages 提交、缓存键、正式 release 和线上地址。
+2. 新需求从 0.1.0 分支为新语义版本，不覆盖本目录、`gh-pages` 稳定提交或缓存键。
+3. 任何科学或交互修正先更新规格与 decision log，再执行全量自动测试、本地浏览器 QA、独立 staging 和线上复测。
 
 ## 残余风险
 

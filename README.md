@@ -2,6 +2,8 @@
 
 面向高中生物“孟德尔一对相对性状杂交实验与分离定律”的 2D 交互模拟器。它把亲本基因型、配子形成、随机受精、Punnett 方格、理论概率与有限样本观察放在同一条可检查的证据链中。
 
+在线版本：https://doubao432.github.io/bio-b2-c01-mendel-segregation-v010/
+
 ## 本地运行
 
 ```powershell
